@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "site": "netpulse-ai-zytron",
+    "public": "out",
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/companion/bundle",
+        "destination": "/netpulse-companion.zip"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
